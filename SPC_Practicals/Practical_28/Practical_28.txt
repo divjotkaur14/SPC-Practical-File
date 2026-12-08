@@ -1,0 +1,29 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 28
+
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+A complex number a + bi has a real part and an imaginary part. A structure Complex with the members
+real and imag is defined; to add two complex numbers the real parts are added together and the
+imaginary parts are added together.
+
+Files:
+Practical_28.c - program code
+
+Compile and Run:
+gcc Practical_28.c -o Practical_28
+./Practical_28
+
+Output:
+Please enter real and imaginary part of first complex number: 3 4
+Please enter real and imaginary part of second complex number: 5 -2
+
+First number  = 3.0 + 4.0i
+Second number = 5.0 - 2.0i
+Sum           = 8.0 + 2.0i

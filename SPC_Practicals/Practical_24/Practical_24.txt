@@ -1,0 +1,32 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 24
+
+Aim:
+Create a program to multiply two matrices using multi-dimensional arrays.
+
+Concept Used:
+Matrix A (r1 x c1) can be multiplied with matrix B (r2 x c2) only if c1 = r2. The resultant matrix
+has r1 rows and c2 columns and each element is C[i][j] = sum of A[i][k] * B[k][j] for k = 0 to c1-1,
+calculated with three nested loops.
+
+Files:
+Practical_24.c - program code
+
+Compile and Run:
+gcc Practical_24.c -o Practical_24
+./Practical_24
+
+Output:
+Please enter rows and columns of first matrix: 2 3
+Please enter rows and columns of second matrix: 3 2
+Please enter elements of first matrix:
+1 2 3 4 5 6
+Please enter elements of second matrix:
+7 8 9 10 11 12
+Product of the matrices:
+   58   64
+  139  154

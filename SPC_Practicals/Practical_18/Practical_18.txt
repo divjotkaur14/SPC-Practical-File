@@ -1,0 +1,31 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 18
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use
+break/continue/goto in a loop.
+
+Concept Used:
+Loops repeat statements. The break statement terminates the loop immediately, continue skips the
+remaining statements of the current iteration and goes to the next iteration, and goto transfers
+control to a labelled statement.
+
+Files:
+Practical_18.c - program code
+
+Compile and Run:
+gcc Practical_18.c -o Practical_18
+./Practical_18
+
+Output:
+(a) First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34 
+
+(b) Please enter N: 20
+    Sum of even numbers up to 20 = 110
+
+(c) Using continue (skip 5) and break (stop at 8): 1 2 3 4 6 7 
+    Using goto: 1 2 3 4 5

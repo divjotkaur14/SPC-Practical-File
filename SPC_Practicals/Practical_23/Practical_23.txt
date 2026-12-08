@@ -1,0 +1,26 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 23
+
+Aim:
+Practice while loop: an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+To find duplicates every element is compared with all the elements after it using nested while
+loops. When two equal elements are found, the value is printed once (an auxiliary array is used to
+remember the values which are already reported).
+
+Files:
+Practical_23.c - program code
+
+Compile and Run:
+gcc Practical_23.c -o Practical_23
+./Practical_23
+
+Output:
+Please enter the number of elements: 8
+Please enter 8 integers: 4 7 2 4 9 7 1 4
+Duplicate elements: 4 7

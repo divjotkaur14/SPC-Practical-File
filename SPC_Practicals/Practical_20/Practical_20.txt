@@ -1,0 +1,33 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 20
+
+Aim:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c)
+swapping two numbers.
+
+Concept Used:
+A function is a self-contained block of code that performs a specific task and has a declaration
+(prototype), a definition and a call. Arguments are passed by value (a copy is passed) or by address
+using pointers; swapping two numbers needs call by reference so that the original variables change.
+
+Files:
+Practical_20.c - program code
+
+Compile and Run:
+gcc Practical_20.c -o Practical_20
+./Practical_20
+
+Output:
+Please enter a number for factorial: 5
+Factorial of 5 = 120
+
+Please enter a number to check prime: 17
+17 is a prime number
+
+Please enter two numbers to swap: 10 20
+Before swapping: a = 10, b = 20
+After swapping : a = 20, b = 10

@@ -1,0 +1,25 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 14
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concept Used:
+The Fibonacci series is a sequence in which each term is the sum of the previous two terms, starting
+with 0 and 1 (0, 1, 1, 2, 3, 5, 8, ...). It is generated using a loop that keeps the last two terms
+and calculates the next one.
+
+Files:
+Practical_14.c - program code
+
+Compile and Run:
+gcc Practical_14.c -o Practical_14
+./Practical_14
+
+Output:
+Please enter the number of terms: 10
+Fibonacci series: 0 1 1 2 3 5 8 13 21 34

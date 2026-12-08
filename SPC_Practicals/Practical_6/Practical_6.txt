@@ -1,0 +1,44 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 6
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof()
+and perform sample arithmetic operations.
+
+Concept Used:
+Basic data types are char, int, float, double and void. Type modifiers (short, long, signed,
+unsigned) change the size or range of a type. The sizeof operator returns the number of bytes
+occupied by a type or variable, and its result (type size_t) is printed with %zu.
+
+Files:
+Practical_6.c - program code
+
+Compile and Run:
+gcc Practical_6.c -o Practical_6
+./Practical_6
+
+Output:
+Size of char           : 1 byte(s)
+Size of unsigned char  : 1 byte(s)
+Size of short int      : 2 byte(s)
+Size of int            : 4 byte(s)
+Size of unsigned int   : 4 byte(s)
+Size of long int       : 4 byte(s)
+Size of long long int  : 8 byte(s)
+Size of float          : 4 byte(s)
+Size of double         : 8 byte(s)
+Size of long double    : 12 byte(s)
+
+Sample arithmetic operations (a = 20, b = 6)
+a + b = 26
+a - b = 14
+a * b = 120
+a / b = 3
+a % b = 2
+a / b (float) = 3.33
+
+(Sizes shown are from Windows/MinGW; long int and long double can differ on other systems.)

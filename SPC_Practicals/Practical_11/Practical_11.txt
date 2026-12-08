@@ -1,0 +1,25 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 11
+
+Aim:
+Create a program using a while loop to print the sum of first n natural numbers.
+
+Concept Used:
+A while loop is an entry-controlled loop that repeats a block of statements as long as its condition
+is true. The loop needs an initialisation of the counter, a condition and an update statement inside
+the body to avoid an infinite loop.
+
+Files:
+Practical_11.c - program code
+
+Compile and Run:
+gcc Practical_11.c -o Practical_11
+./Practical_11
+
+Output:
+Please enter the value of n: 10
+Sum of first 10 natural numbers = 55

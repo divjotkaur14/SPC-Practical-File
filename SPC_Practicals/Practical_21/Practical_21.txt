@@ -1,0 +1,35 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 21
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Storage classes define the scope, lifetime and default value of a variable. auto: local variable
+created on entering a block (default for local variables). static: keeps its value between function
+calls and is initialised only once. register: requests that the variable be stored in a CPU register
+for fast access. extern: declares a variable that is defined elsewhere (global variable).
+
+Files:
+Practical_21.c - program code
+
+Compile and Run:
+gcc Practical_21.c -o Practical_21
+./Practical_21
+
+Output:
+---- auto and static ----
+auto a = 1, static s = 1
+auto a = 1, static s = 2
+auto a = 1, static s = 3
+
+---- extern ----
+extern globalVar = 50
+extern globalVar = 60
+
+---- register ----
+Sum of first 5 numbers using register variable = 15

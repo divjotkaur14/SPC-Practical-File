@@ -1,0 +1,36 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 4
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in
+a formatted way.
+
+Concept Used:
+The scanf() function reads formatted input from the keyboard (%s/%[^\n] for strings, %d for int, %f
+for float) and printf() prints formatted output using format specifiers and field width/precision
+such as %-15s and %.2f.
+
+Files:
+Practical_4.c - program code
+
+Compile and Run:
+gcc Practical_4.c -o Practical_4
+./Practical_4
+
+Output:
+Please enter name: Divjot
+Please enter age: 18
+Please enter marks in three subjects: 100 100 100
+
+------ Student Details ------
+Name           : Divjot
+Age            : 18
+Subject 1      : 100.00
+Subject 2      : 100.00
+Subject 3      : 100.00
+Total          : 300.00
+Average        : 100.00

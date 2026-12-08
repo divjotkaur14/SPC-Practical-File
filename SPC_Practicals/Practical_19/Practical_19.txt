@@ -1,0 +1,25 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 19
+
+Aim:
+Write a program to display prime numbers between intervals using a function.
+
+Concept Used:
+A prime number is a number greater than 1 that is divisible only by 1 and itself. A user-defined
+function isPrime() returns 1 for a prime number and 0 otherwise, and it is called for every number
+in the given interval.
+
+Files:
+Practical_19.c - program code
+
+Compile and Run:
+gcc Practical_19.c -o Practical_19
+./Practical_19
+
+Output:
+Please enter the lower and upper limit of the interval: 10 50
+Prime numbers between 10 and 50 are: 11 13 17 19 23 29 31 37 41 43 47

@@ -1,0 +1,67 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 7
+
+Aim:
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and
+bitwise operations. Display results clearly.
+
+Concept Used:
+Operators are symbols that perform operations on operands. Arithmetic (+ - * / %), relational (< >
+<= >= == !=) and logical (&& || !) operators give values used in decisions; assignment operators (=,
++=, -= ...) store values; ++ and -- increase or decrease by one (prefix/postfix); bitwise operators
+(& | ^ ~ << >>) work on individual bits.
+
+Files:
+Practical_7.c - program code
+
+Compile and Run:
+gcc Practical_7.c -o Practical_7
+./Practical_7
+
+Output:
+---- Arithmetic Operators ----
+a + b = 17
+a - b = 7
+a * b = 60
+a / b = 2
+a % b = 2
+
+---- Relational Operators ----
+a > b  : 1
+a < b  : 0
+a == b : 0
+a != b : 1
+a >= b : 1
+a <= b : 0
+
+---- Logical Operators ----
+(a > 5 && b > 10) : 0
+(a > 5 || b > 10) : 1
+!(a > 5)          : 0
+
+---- Assignment Operators ----
+c = a   : 12
+c += b  : 17
+c -= b  : 12
+c *= b  : 60
+c /= b  : 12
+c %= b  : 2
+
+---- Increment / Decrement ----
+c = 10
+c++ : 10
+++c : 12
+c-- : 12
+--c : 10
+
+---- Bitwise Operators ----
+a & b  = 4
+a | b  = 13
+a ^ b  = 9
+~a     = -13
+a << 1 = 24
+a >> 1 = 6

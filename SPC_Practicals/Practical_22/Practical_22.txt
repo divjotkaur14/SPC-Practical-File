@@ -1,0 +1,39 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 22
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find
+highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concept Used:
+An array is a collection of elements of the same type stored in contiguous memory locations and
+accessed by an index starting from 0. A two-dimensional array stores data in rows and columns;
+matrix addition is done by adding the elements at the same position: C[i][j] = A[i][j] + B[i][j].
+
+Files:
+Practical_22.c - program code
+
+Compile and Run:
+gcc Practical_22.c -o Practical_22
+./Practical_22
+
+Output:
+Please enter number of students: 5
+Please enter the marks of 5 students: 72 85 90 64 78
+Total   = 389
+Average = 77.80
+Highest = 90
+Lowest  = 64
+
+Please enter elements of first 3x3 matrix:
+1 2 3 4 5 6 7 8 9
+Please enter elements of second 3x3 matrix:
+9 8 7 6 5 4 3 2 1
+Sum of the matrices:
+  10  10  10
+  10  10  10
+  10  10  10

@@ -1,0 +1,29 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 3
+
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and
+include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+Preprocessor directives begin with # and are processed before compilation. #include inserts a header
+file, #define creates symbolic constants and function-like macros (text substitution). Comments are
+removed by the compiler and have no effect on the output, so code placed inside a comment is not
+executed.
+
+Files:
+Practical_3.c - program code
+
+Compile and Run:
+gcc Practical_3.c -o Practical_3
+./Practical_3
+
+Output:
+Value of PI  = 3.14159
+Value of MAX = 100
+Square of 5 = 25
+Area of circle of radius 5 = 78.54

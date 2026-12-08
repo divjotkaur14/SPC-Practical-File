@@ -1,0 +1,44 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 1
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!"
+program.
+
+Concept Used:
+Installing C compiler and setting up IDE: Compiler installation, IDE setup, writing and running a
+simple C program.
+
+Procedure:
+Step 1: Install Code::Blocks
+Go to codeblocks.org and download the version with MinGW included (e.g., codeblocks-20.03mingw-setup.exe).
+Run the downloaded installer and follow the installation instructions, keeping the default settings.
+Ensure that MinGW is installed, as it includes the GCC compiler.
+
+Step 2: Set Up Code::Blocks
+Launch Code::Blocks from the Start menu or desktop shortcut. Go to Settings -> Compiler, select
+GNU GCC Compiler and click Set as Default.
+
+Step 3: Write the "Hello, World!" Program
+Go to File -> New -> Project. Select Console Application and click Go. Click Next, select C as the
+language, and click Next. Enter a project title (e.g., HelloWorld), choose a location to save the
+project, click Next and then Finish. In the Project pane on the left, expand Sources and double-click
+on main.c to open the file. Write the program (saved in this folder as Practical_1.c).
+
+Step 4: Compile and Run the Program
+Click the Run button (green arrow icon) to execute the program. "Hello, World!" is printed in the
+console window.
+
+Files:
+Practical_1.c - program code
+
+Compile and Run:
+gcc Practical_1.c -o Practical_1
+./Practical_1
+
+Output:
+Hello, World!

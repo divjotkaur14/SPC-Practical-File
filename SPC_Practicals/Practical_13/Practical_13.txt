@@ -1,0 +1,26 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 13
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+Using the % operator the last digit of a number is obtained and using the / operator that digit is
+removed. Repeating this in a loop counts the digits and builds the reversed number (rev = rev * 10 +
+digit).
+
+Files:
+Practical_13.c - program code
+
+Compile and Run:
+gcc Practical_13.c -o Practical_13
+./Practical_13
+
+Output:
+Please enter a number: 12345
+Number of digits in 12345 = 5
+Reverse of 12345 = 54321

@@ -1,0 +1,30 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 15
+
+Aim:
+Write the following programs using switch case statement: (i) to check that an input alphabet is
+vowel or consonant, (ii) to check whether a number is positive, negative or zero.
+
+Concept Used:
+The switch statement compares an expression with several case constants. Several case labels can
+share one block (fall-through) which is used to group all vowels together. For checking the sign of
+a number the expression (n > 0) - (n < 0) is used, because switch cannot test relational ranges
+directly.
+
+Files:
+Practical_15.c - program code
+
+Compile and Run:
+gcc Practical_15.c -o Practical_15
+./Practical_15
+
+Output:
+Please enter an alphabet: E
+E is a vowel
+
+Please enter a number: -7
+-7 is negative

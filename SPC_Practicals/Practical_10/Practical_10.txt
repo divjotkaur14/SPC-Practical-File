@@ -1,0 +1,27 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 10
+
+Aim:
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a
+switch-case for displaying grade remarks.
+
+Concept Used:
+The if-else-if ladder tests a series of conditions from top to bottom and executes the block of the
+first true condition. The switch statement selects one of many case labels by matching the value of
+an expression; break stops the execution from falling into the next case.
+
+Files:
+Practical_10.c - program code
+
+Compile and Run:
+gcc Practical_10.c -o Practical_10
+./Practical_10
+
+Output:
+Please enter marks (0-100): 99
+Marks = 99.00, Grade = A
+Remarks: Outstanding

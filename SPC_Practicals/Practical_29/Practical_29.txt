@@ -1,0 +1,67 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 29
+
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of
+structure and array within structure.
+
+Concept Used:
+An array of structures stores the records of several employees (emp[5]). An array within a structure
+means that a member of the structure is itself an array: here name is a character array and
+salary[3] stores the salary of three months for each employee.
+
+Files:
+Practical_29.c - program code
+
+Compile and Run:
+gcc Practical_29.c -o Practical_29
+./Practical_29
+
+Output:
+
+Please enter details of employee 1
+ID: 1
+Name: Aman
+Salary of month 1: 30000
+Salary of month 2: 30000
+Salary of month 3: 32000
+
+Please enter details of employee 2
+ID: 2
+Name: Ajay
+Salary of month 1: 25000
+Salary of month 2: 26000
+Salary of month 3: 25500
+
+Please enter details of employee 3
+ID: 3
+Name: Riya
+Salary of month 1: 40000
+Salary of month 2: 40000
+Salary of month 3: 41000
+
+Please enter details of employee 4
+ID: 4
+Name: Jiya
+Salary of month 1: 35000
+Salary of month 2: 34000
+Salary of month 3: 36000
+
+Please enter details of employee 5
+ID: 4
+Name: Karan
+Salary of month 1: 28000
+Salary of month 2: 29000
+Salary of month 3: 28500
+
+ID    Name            Month 1    Month 2    Month 3    Total     
+----------------------------------------------------------------
+1     Aman            30000.00   30000.00   32000.00   92000.00  
+2     Ajay            25000.00   26000.00   25500.00   76500.00  
+3     Riya            40000.00   40000.00   41000.00   121000.00 
+4     Jiya            35000.00   34000.00   36000.00   105000.00 
+4     Karan           28000.00   29000.00   28500.00   85500.00

@@ -1,0 +1,30 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 27
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+A structure Distance with members feet and inch is used to represent a distance. While adding, the
+inches are added and if the sum is 12 or more, 12 inches are converted into 1 foot (carry).
+
+Files:
+Practical_27.c - program code
+
+Compile and Run:
+gcc Practical_27.c -o Practical_27
+./Practical_27
+
+Output:
+Please enter first distance
+Feet: 5
+Inch: 8.5
+Please enter second distance
+Feet: 3
+Inch: 7.5
+
+Sum of distances = 9 feet 4.00 inch

@@ -1,0 +1,34 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 5
+
+Aim:
+Declare variables of different types (int, float, char) and constants. Assign values and print them.
+Experiment with naming conventions and scope.
+
+Concept Used:
+A variable is a named memory location whose type decides its size and the values it can hold.
+Constants are fixed values created with the const keyword or #define. Identifiers must start with a
+letter or underscore, are case-sensitive and cannot be keywords. Scope: a global variable is visible
+in the whole file, while a local variable is visible only inside the block in which it is declared.
+
+Files:
+Practical_5.c - program code
+
+Compile and Run:
+gcc Practical_5.c -o Practical_5
+./Practical_5
+
+Output:
+College       : Chitkara University
+Age           : 19
+CGPA          : 8.75
+Grade         : A
+PI value      : 3.14159
+Total marks   : 450
+Global count  : 100
+Inner block age : 25
+Outer block age : 19

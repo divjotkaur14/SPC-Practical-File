@@ -1,0 +1,46 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 26
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their
+information.
+
+Concept Used:
+A structure (struct) is a user-defined data type that groups variables of different types under one
+name; its members are accessed with the dot (.) operator. An array of structures stores the records
+of many students.
+
+Files:
+Practical_26.c - program code
+
+Compile and Run:
+gcc Practical_26.c -o Practical_26
+./Practical_26
+
+Output:
+Please enter the number of students: 3
+
+Please enter details of student 1
+Roll number: 101
+Name: Divjot Kaur
+Marks: 98.8
+
+Please enter details of student 2
+Roll number: 102
+Name: Swati
+Marks: 98
+
+Please enter details of student 3
+Roll number: 103
+Name: Amit
+Marks: 85
+
+Roll No    Name                 Marks     
+-----------------------------------------
+101        Divjot Kaur          98.80     
+102        Swati                98.00     
+103        Amit                 85.00

@@ -1,0 +1,39 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 16
+
+Aim:
+Write a program to print the following patterns: (a) increasing right-angled triangle of stars, (b)
+right-aligned triangle of stars.
+
+Concept Used:
+Patterns are printed using nested loops: the outer loop controls the rows and the inner loop(s)
+control the columns (spaces and stars). The number of spaces and stars in every row is expressed in
+terms of the row number.
+
+Files:
+Practical_16.c - program code
+
+Compile and Run:
+gcc Practical_16.c -o Practical_16
+./Practical_16
+
+Output:
+Pattern (a)
+*
+**
+***
+****
+*****
+******
+
+Pattern (b)
+     *
+    **
+   ***
+  ****
+ *****
+******

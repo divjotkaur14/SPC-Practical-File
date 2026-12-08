@@ -1,0 +1,28 @@
+Structured Programming Concepts (26CSE0105)
+Name: Divjot Kaur | Roll No: 2610990249
+Group: G10 | Sem: 2nd | BE (CSE)
+Chitkara University
+
+Practical 2
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with the
+main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+Structure of a C program: header file inclusion (#include <stdio.h>), the main() function where
+execution begins, statements ending with a semicolon, the printf() function for output, single-line
+(//) and multi-line (/* */) comments, and the return statement. Compilation: gcc filename.c -o
+filename, execution: ./filename.
+
+Files:
+Practical_2.c - program code
+
+Compile and Run:
+gcc Practical_2.c -o Practical_2
+./Practical_2
+
+Output:
+Hello, C!
+Welcome to Structured Programming Concepts
+This is the basic syntax of a C program
